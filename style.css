@@ -1,10 +1,155 @@
+header {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 18px;
+    padding: 15px 20px;
+    
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0px;
+}
+
+
 .Medline {
     width: 70px;
 }
 
+#house {
+    flex: 1;
+    max-width: 50%;
+    height: auto;
+    border-radius: 8px;
+}
 
+.herocontent {
+    flex: 1;
+}
+
+.rightheader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    
+}
+
+.navlist {
+    list-style-type: none;
+    display: flex;
+    margin: 0px;
+    padding: 0px;
+    gap: 20px;
+    
+}
 
 .operations {
+    flex: auto;
     text-align: center;
+    flex-direction: column;
     
+}
+
+.herobackground {
+    background-color: #1F2937;
+    padding: 100px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+#herotext {
+    color: #F9FAF8;
+    font-weight: 900;
+    
+}
+
+#herosubtext {
+    font-size: 18px;
+    color: #c3c5c9;
+    font-weight: 900;
+
+}
+
+.userblue {
+    background-color: #3882F6;
+    border-radius: 12px;
+    margin: 90px;
+    color:#F9FAF8
+    
+}
+
+.infolist {
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+    padding: 10px;
+    justify-content: space-between;
+}
+
+#itemone {
+    outline: 5px solid #3882F6;
+    border-radius: 8px;
+}
+
+#itemtwo {
+    outline: 5px solid #3882F6;
+    border-radius: 8px;
+}
+
+#itemthree {
+    outline: 5px solid #3882F6;
+    border-radius: 8px;
+}
+
+#itemfour {
+    outline: 5px solid #3882F6;
+    border-radius: 8px;
+}
+
+.tagline {
+    background-color: #E5E7EB;
+}
+
+#quote {
+    text-align: center;
+    font-size: 40px;
+    font-style: italic;
+}
+
+#quotename {
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+
+}
+
+#copyright {
+    text-align: center;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    margin: 0px;
+    padding: 28px;
+}
+
+.buttonone {
+    display: flex;
+    margin: 0px;
+    border-radius: 5px;
+    padding: 5px 24px;
+}
+
+.signup {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+}
+
+#buttontwo {
+    border-radius: 5px;
+    border: 2px solid #F9FAF8;
+    background-color: #3882F6;
+    color: #F9FAF8;
+    padding: 8px 24px;
 }
